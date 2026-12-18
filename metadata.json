@@ -1,0 +1,6 @@
+{
+  "name": "Paisa Path",
+  "description": "Paisa Path Bookstore — currently under maintenance. Contact us directly on TikTok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
